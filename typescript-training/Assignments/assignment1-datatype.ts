@@ -1,4 +1,4 @@
-//1.Temperature in city
+ //1.Temperature in city
 let temperature: number =25.5;
 console.log("Temperature:", temperature);
 //2.Customer order placing
